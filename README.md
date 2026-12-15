@@ -1,3 +1,26 @@
+<!-- cover-section:start -->
+<p align="center"><img src="docs/cover.png" alt="المخزون ونقطة البيع — Arabic Inventory & POS" width="100%"></p>
+
+## المخزون ونقطة البيع — Arabic Inventory & POS
+
+نظام مخزون ومبيعات خفيف للمحلات والصيدليات الصغيرة يعمل محلياً بالكامل دون إنترنت.
+
+### المشكلة
+إدارة المخزون بالدفتر تضيّع الأصناف والفواتير ولا تنبّه قبل النفاد.
+
+### الحل
+منتجات بالباركود والسعر والتكلفة وحد أدنى، بحث فوري، فواتير بيع مرقّمة، تنبيه نقص مخزون، تقرير مبيعات يومي.
+
+### أمثلة ومميزات
+- بيع بالباركود، تنبيه «فيتامين سي: 8 فقط»، تقرير نهاية اليوم.
+
+**التقنيات:** Python قياسي فقط، SQLite، واجهة عربية RTL، يعمل Offline.
+
+> Lightweight inventory & POS for small shops and pharmacies, fully offline: barcodes, numbered invoices, low-stock alerts, daily sales report. Pure Python + SQLite.
+
+---
+<!-- cover-section:end -->
+
 # نظام المخزون والمبيعات العربي — Arabic Inventory & POS
 
 نظام خفيف للمحلات والصيدليات الصغيرة يعمل محلياً بالكامل دون إنترنت:
