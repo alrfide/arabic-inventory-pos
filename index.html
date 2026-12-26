@@ -44,12 +44,12 @@ label{font-size:13px;color:#3f5a46}.num{width:80px;padding:6px;border:1px solid 
 <p>اضغط أي منتج لإضافته إلى السلة — المخزون ينقص فوراً، وتنبيه النفاد يظهر قبل أن يفرغ الرف.</p></header>
 <main id="main-content">
 <section class="card">
-<input type="search" id="q" placeholder="ابحث عن منتج… (جرّب: قهوة)">
+<input type="search" id="q" placeholder="ابحث عن منتج… (جرّب: قهوة)" aria-label="ابحث عن منتج… (جرّب: قهوة)">
 <div class="grid" id="grid"></div>
 <form class="add" id="addForm">
-<input id="newName" placeholder="منتج جديد" required>
-<input id="newPrice" type="number" min="0" step="0.01" placeholder="السعر" required>
-<input id="newStock" type="number" min="0" step="1" placeholder="المخزون" required>
+<input id="newName" placeholder="منتج جديد" required aria-label="منتج جديد">
+<input id="newPrice" type="number" min="0" step="0.01" placeholder="السعر" required aria-label="السعر">
+<input id="newStock" type="number" min="0" step="1" placeholder="المخزون" required aria-label="المخزون">
 <button>إضافة</button></form>
 </section>
 <aside class="card">
