@@ -1,5 +1,6 @@
 <!-- cover-section:start -->
 <p align="center"><img src="docs/cover.png" alt="المخزون ونقطة البيع — Arabic Inventory & POS" width="100%"></p>
+**▶ نموذج حي يعمل:** https://alrfide.github.io/arabic-inventory-pos/ — بع منتجاً وشاهد المخزون ينقص وتنبيه النفاد والإيصال فوراً (بيانات تجريبية).
 
 ## المخزون ونقطة البيع — Arabic Inventory & POS
 
