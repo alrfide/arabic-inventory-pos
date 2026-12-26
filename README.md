@@ -69,3 +69,12 @@ Multi-branch, multi-user and permissions are a paid extension on top of
 this base, not a hidden promise in the code.
 
 MIT License — Abdulaleem Al-Rofaid
+
+---
+
+## اطلب نظاماً مشابهاً لنشاطك
+
+أبني مواقع وأنظمة عربية RTL للمطاعم والمتاجر والعيادات والمعاهد: صفحة طلب واتساب، منيو QR، حجز مواعيد، لوحة تحكم، أو شات بوت دعم — بتصميم بهوية نشاطك وتسليم سريع.
+
+- واتساب: https://wa.me/967771796368
+- ملفي وخدماتي على Contra: https://contra.com/abdulaleem_alrfide_gvhbctkn
